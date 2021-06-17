@@ -7,9 +7,8 @@
 |4|                          |sense width|                 
 |5|                          |move conveyor belt forward|           
 |6|                          |stop object near beam|          
-|7|                          |flip desired object towards right|   
-|8|                          |flip desired object towards left|  
-|9|                          |collect desired object|          
+|7|                          |push desired objects|   
+|8|                          |collect desired object|          
   	     
 
 
@@ -17,13 +16,13 @@
 
                      
      
-																			### Activity - 3 : 
-Morphological Chart					
+																			
+## 3C.Morphological Chart					
 |Serial No|Subfunctions|Means 1|Means 2|Means 3|Means 4|
 |---------|------------|-------|-------|-------|-------|         
 |1| Place object|	     		                                                          
 |2|sense|Infrared sensor|proximity sensor|Ultrasonic sensor|photoelectric sensor|
 |3|moving of object|conveyor belt|Roller conveyor|pneumatic sensor|chute conveyor|
 |4|movement of conveyor|DC motor|stepper motor|servo motor|capper|
-|5|flipping of object|Geared BO motor|Helical Gear box|Brake motor|NU Vertical gear box|
+|5|pushing of object|Geared BO motor|Helical Gear box|Brake motor|NU Vertical gear box|
 |6|process completion signals|Buffer| LCD screen display|LED indicator|speaker|
