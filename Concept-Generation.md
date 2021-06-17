@@ -1,4 +1,4 @@
-###  Activity 1		
+## 3A.List of Functions	
 |serial no|Functions from User Perspective|Functions from Designer Perspective|
 |---------|-------------------------------|-----------------------------------| 
 |1|sort object based on width|place the object|             
@@ -13,16 +13,11 @@
   	     
 
 
-###  Activity 2 
-|             |Function Tree       |           |              |
-|-------------|--------------------|-----------|--------------|
-|             |item sorting machine|           |					
-|             | based on width     |	       |		
-|Handel object    |identification      |indication |collection|	
-|Place object     |i)sense width       |i)process completion|		
-|ii)sense object  |ii)move forward     |ii)sorting|		  
-|	   	  |iii)flip 	       |	   |            
-### Activity - 3 : 
+## 3B.Function Tree
+
+                     
+     
+																			### Activity - 3 : 
 Morphological Chart					
 |Serial No|Subfunctions|Means 1|Means 2|Means 3|Means 4|
 |---------|------------|-------|-------|-------|-------|         
