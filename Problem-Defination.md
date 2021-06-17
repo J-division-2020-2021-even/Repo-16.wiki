@@ -29,6 +29,7 @@ Automatic item sorting machine.(Automatic Product Sorting Machine is system whic
 |2|The weight of the machine to be less|
 |3|Signal to be provided when overloaded|
 |4|It should be movable|
+|5|Provide desired output.
 ### Problem definition version 1.1
 The machine should have the criteria to sort based on width.The machine is much efficient when it weighs less.It should provide a indication when it is overloaded.It is also expected that machine to be movable.
 ## 1.4 Identification of Constraints
@@ -45,7 +46,7 @@ The maximum number of items a machine can sort at once is around 10.Power suppli
 |1|The number of items sorted should be displayed.|
 |2|The machine should indicate after the completion of work.|
 |3|It should complete the work as soon as possible.|
-|4|Provide desired output.
+
 
 ## Problem definition version 1.3
 The machine should have the criteria to sort based on width.The machine is much efficient when it weighs less.It should provide a indication when it is overloaded.It is also expected that machine to be movable.The maximum number of items a machine can sort at once is around 10.Power supplied to the machine is 220v.Size of the machine expected is around 5x5x5 feet.The machine we develop should be able to display the number of items it sorts.It should give a signal after completion of the work.It is also expected to complete the work as soon as possible.
